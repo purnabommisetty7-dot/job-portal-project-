@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Job Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('jobs')">Jobs</button>
+<button onclick="showPage('apply')">Apply</button>
+<button onclick="showPage('dashboard')">Dashboard</button>
+</nav>
+
+<div class="container">
+
+<!-- Home -->
+<div id="home">
+<h2>Candidate Registration</h2>
+
+<input type="text" id="name" placeholder="Enter Name">
+<input type="email" id="email" placeholder="Enter Email">
+<input type="password" id="password" placeholder="Enter Password">
+
+<select id="role">
+<option value="candidate">Candidate</option>
+<option value="recruiter">Recruiter</option>
+</select>
+
+<button onclick="registerUser()">Register</button>
+
+</div>
+
+
+<!-- Jobs Page -->
+<div id="jobs" class="hidden">
+
+<h2>Available Jobs</h2>
+
+<div id="jobList"></div>
+
+</div>
+
+
+<!-- Apply Page -->
+<div id="apply" class="hidden">
+
+<h2>Apply for Job</h2>
+
+<input type="text" id="jobID" placeholder="Enter Job ID">
+<input type="text" id="candidateID" placeholder="Enter Candidate ID">
+<input type="text" id="resume" placeholder="Resume Link">
+
+<button onclick="applyJob()">Apply</button>
+
+</div>
+
+
+<!-- Recruiter Dashboard -->
+<div id="dashboard" class="hidden">
+
+<h2>Post Job</h2>
+
+<input type="text" id="jobTitle" placeholder="Job Title">
+<input type="text" id="company" placeholder="Company Name">
+
+<textarea id="description" placeholder="Job Description"></textarea>
+
+<button onclick="postJob()">Post Job</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
